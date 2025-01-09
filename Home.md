@@ -9,14 +9,13 @@ If you have any questions about this guide please let me know either via github,
 # Things you should know and understand
 First of all you should have at least some general understanding of the biology we are dealing with: [read this file](https://github.com/Tu6ka/onboarding-guide/blob/main/ThingsToKnow/BioBackground.md)
 
-When you happy with that, please make sure you at least have rough idea of a background in computer science, it is not too deep but is highly recomended especially if you are not tech-savvy: [read that file](https://github.com/Tu6ka/onboarding-guide/blob/main/ThingsToKnow/TechBackground.md)
+When you happy with that, please make sure you at least have rough idea of a background in computer science, it is not too deep but is highly reccomended especially if you are not tech-savvy: [read that file](https://github.com/Tu6ka/onboarding-guide/blob/main/ThingsToKnow/TechBackground.md)
 
 There is also smaller section about how exactly our computational infrastructure is arranged with some usefull information: [here](https://github.com/Tu6ka/onboarding-guide/blob/main/ThingsToKnow/BeforeUStart.md)
 
 And finally, if you are planning to do bioinformatics, and if you reading this you quite likely do, you need to know some background on how computational biology is working: [read following file](https://github.com/Tu6ka/onboarding-guide/blob/main/ThingsToKnow/InfoBackground.md)
 
-It is highly recomended to read all three documents as there will be an exam on that material... I warned you.
-
+It is highly recommended to read all these documents before starting. There will be a question 
 
 
 
